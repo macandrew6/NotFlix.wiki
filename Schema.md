@@ -7,6 +7,7 @@
 | session_token   | string    | not-null, indexed, unique |
 | created_at      | datetime  | not-null                  |
 | updated_at      | datetime  | not-null                  |
+
 Associations:
 has many lists
 
@@ -23,6 +24,7 @@ has many lists
 | content_length | string    | not-null                  |
 | created_at     | datetime  | not-null                  |
 | updated_at     | datetime  | not-null                  |
+
 Associations:
 has many lists
 has many genres
@@ -34,6 +36,7 @@ has many genres
 | name        | string    | not-null              |
 | created_at  | datetime  | not-null              |
 | updated_at  | datetime  | not-null              |
+
 Associations:
 has many movies
 
@@ -45,6 +48,7 @@ has many movies
 | genre_id    | integer   | not-null, foreign key |
 | created_at  | datetime  | not-null              |
 | updated_at  | datetime  | not-null              |
+
 Associations:
 belongs to movie
 belongs to genre
@@ -57,6 +61,7 @@ belongs to genre
 | user_id     | integer   | not-null, foreign key |
 | created_at  | datetime  | not-null              |
 | updated_at  | datetime  | not-null              |
+
 Associations:
 belongs to user
 
@@ -68,6 +73,7 @@ belongs to user
 | list_id     | integer   | not-null, foreign key |
 | created_at  | datetime  | not-null              |
 | updated_at  | datetime  | not-null              |
+
 Associations:
 belongs to movie
 belongs to list
