@@ -9,7 +9,7 @@
 | updated_at      | datetime  | not-null                  |
 
 Associations:
-has many lists
+* has many lists
 
 ## Movies
 |   column name  | data type |          details          |
@@ -26,8 +26,8 @@ has many lists
 | updated_at     | datetime  | not-null                  |
 
 Associations:
-has many lists
-has many genres
+* has many lists
+* has many genres
 
 ## Genres
 | column name | data type |        details        |
@@ -38,7 +38,7 @@ has many genres
 | updated_at  | datetime  | not-null              |
 
 Associations:
-has many movies
+* has many movies
 
 ## Movies_Genres
 | column name | data type |        details        |
@@ -50,8 +50,8 @@ has many movies
 | updated_at  | datetime  | not-null              |
 
 Associations:
-belongs to movie
-belongs to genre
+* belongs to movie
+* belongs to genre
 
 ## Lists
 | column name | data type |        details        |
@@ -63,7 +63,7 @@ belongs to genre
 | updated_at  | datetime  | not-null              |
 
 Associations:
-belongs to user
+* belongs to user
 
 ## Movies_List
 | column name | data type |        details        |
@@ -75,5 +75,5 @@ belongs to user
 | updated_at  | datetime  | not-null              |
 
 Associations:
-belongs to movie
-belongs to list
+* belongs to movie
+* belongs to list
