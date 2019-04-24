@@ -1,4 +1,8 @@
-Welcome to the NewFlix wiki!
+# Welcome to the NewFlix wiki!
 
-Link to the real [Netflix](www.netflix.com)
+Link to the NewFlix <- link to heroku goes here
+
+# NewFlix Proposal
+
+
 
