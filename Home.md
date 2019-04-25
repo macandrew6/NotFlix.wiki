@@ -1,8 +1,8 @@
-# Welcome to the NewFlix wiki!
+# Welcome to the NotFlix wiki!
 
-Link to the NewFlix <- link to heroku goes here
+Link to the NotFlix <- link to heroku goes here
 
-# NewFlix Proposal
+# NotFlix Proposal
 
-* [Schema](https://github.com/macandrew6/NewFlix/wiki/Schema)
+* [Schema](https://github.com/macandrew6/NotFlix/wiki/Schema)
 
