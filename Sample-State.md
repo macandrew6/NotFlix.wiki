@@ -55,15 +55,15 @@
     genres: {
       1: {
         id: 1,
-          name: 'Animation',
+        name: 'Animation',
       },
       2: {
         id: 2,
-          name: 'Comedy'
+        name: 'Comedy'
       },
       3: {
         id: 3,
-          name: 'Horror/Thriller'
+        name: 'Horror/Thriller'
       }
     }
     movies_lists: {
