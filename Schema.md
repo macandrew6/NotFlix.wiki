@@ -52,3 +52,5 @@ Associations:
 Associations:
 * belongs to movie
 * belongs to genre
+
+Add MyList Table
