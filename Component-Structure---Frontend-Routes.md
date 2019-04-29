@@ -4,9 +4,6 @@
   * App
     * Splash
       * SignUp
-        * Navbar
-        * Home
-        * MovieLists
       * SignIn
         * Navbar
         * Home
