@@ -17,11 +17,13 @@
   *  AuthRoute path=`"/login"` => component={**LoginContainer**}
   *  ProtectedRoute path=`"/browse"` => component={**NavBarContainer**}
   *  ProtectedRoute path=`"/browse/search/:searchParams"` => component={**SearchBarContainer**}
-  *  ProtectedRoute path=`"/browse"` => component={**Browse**}
-  *  ProtectedRoute path=`"/browse/genres"` => component={**GenresIndexContainer**} 
-    * GenresIndex
-    * ProtectedRoute path=`"/browse/genres/:genreId"` => component={**GenresShowContainer**}
-      * GenresIndexItem
+     * GenresIndexItem
+     * MoviesIndexItem
+  *  ProtectedRoute path=`"/browse"` => component={**GenresIndexContainer**}
+     * GenresIndex
+     * ProtectedRoute path=`"/browse/genres/:genreId"` => component={**GenresShowContainer**}
+       * GenresIndexItem
+       * MoviesIndexItem
   *  ProtectedRoute path=`"/browse/my-list"` => component={**MyListIndexContainer**}
       * MyListIndex
       * MyListIndexItem
