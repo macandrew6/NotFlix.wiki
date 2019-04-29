@@ -27,6 +27,8 @@
     * `GET` / Api::MoviesController#index => **movies/index.json.builder**
   * `/api/movies/:id`
     * `GET` / Api::MoviesController#show => **movies/show.json.builder**
+  * `/api/movies/:id`
+    * `DELETE` / Api::MoviesController#destroy => **movies/show.json.builder**
 
 ## Genres
   * `/api/genres`
