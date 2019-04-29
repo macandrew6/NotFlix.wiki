@@ -6,8 +6,9 @@
       * SignUp
       * SignIn
         * Navbar
+        * MyList
         * Home
-        * MovieLists
+        * GenreLists
 
 ## Frontend Routes
 ***
