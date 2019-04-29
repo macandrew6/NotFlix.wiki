@@ -12,16 +12,17 @@
   * `/api/session`
     * `POST` / Api::SessionsController#create => **show/users/show.json.builder**
   * `/api/session`
-    * `POST` / Api::SessionsController#delete => **show/users/show.json.builder**
+    * `DELETE` / Api::SessionsController#delete => **show/users/show.json.builder**
 
-## Lists
+## MyLists
   * `/api/lists`
-    * `GET` / Api::ListsController#index => **lists/index.json.builder**
+    * `GET` / Api::MyListsController#index => **mylists/index.json.builder**
   * `/api/lists/:id`
-    * `GET` / Api::ListsController#show => **lists/show.json.builder**
+    * `GET` / Api::MyListsController#show => **mylists/show.json.builder**
   * `/api/lists/:id`
-    * `PATCH` / Api::ListsController#update => **lists/show.json.builder**
-
+    * `PATCH` / Api::MyListsController#update => **mylists/show.json.builder** maybe
+  * DESTROY
+ 
 ## Movies
   * `/api/movies`
     * `GET` / Api::MoviesController#index => **movies/index.json.builder**
