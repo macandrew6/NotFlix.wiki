@@ -10,7 +10,7 @@
 * index `email, unique: true`
 * index `session_token, unique: true`
 ### Associations:
-* has many lists
+* has one list
 
 ## Movies
 |   column name  | data type |          details          |
@@ -24,7 +24,7 @@
 | updated_at     | datetime  | not-null                  |
 * index `title unique: true`
 ### Associations:
-* has one list
+* has many list
 * has many genres
 
 ## Genres
