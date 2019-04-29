@@ -19,7 +19,7 @@
   *  ProtectedRoute path=`"/browse/search/:searchParams"` => component={**SearchBarContainer**}
   *  ProtectedRoute path=`"/browse"` => component={**Browse**}
   *  ProtectedRoute path=`"/browse/genres"` => component={**GenresIndexContainer**} 
-    * GenresIndex
+   * GenresIndex
     * ProtectedRoute path=`"/browse/genres/:genreId"` => component={**GenresShowContainer**}
       * GenresIndexItem
   *  ProtectedRoute path=`"/browse/my-list"` => component={**MyListIndexContainer**}
