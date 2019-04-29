@@ -53,4 +53,10 @@ Associations:
 * belongs to movie
 * belongs to genre
 
-Add MyList Table
+## My_Lists
+| column name | data type |        details        |
+|:-----------:|:---------:|:---------------------:|
+| user_id     | integer   | not-null, primary key |
+| movie_id    | integer   | not-null, foreign key |
+| created_at  | datetime  | not-null              |
+| updated_at  | datetime  | not-null              |
