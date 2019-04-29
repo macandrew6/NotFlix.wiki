@@ -18,3 +18,4 @@
   *  ProtectedRoute path=`"/home"` => component={**NavBarContainer**}
   *  ProtectedRoute path=`"/home"` => component={**Home**}
   *  ProtectedRoute path=`"/home/lists"` => component={**MovieListsIndexContainer**} 
+  * 
