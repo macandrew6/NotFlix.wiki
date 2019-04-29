@@ -32,5 +32,5 @@
   * `/api/genres`
     * `GET` / Api::GenresController#index => **genres/index.json.builder**
   * `/api/genres/:id`
-    * GET` / Api::GenresController#show => **genres/show.json.builder**
+    * `GET` / Api::GenresController#show => **genres/show.json.builder**
   
