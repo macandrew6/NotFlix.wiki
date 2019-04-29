@@ -1,5 +1,7 @@
 ## Hosting on Heroku(.5 days)
 
+## Production ReadME(on going)
+
 ## User Auth(1 day)
 * Users can sign up, sign in and logout
 * Demo login with dumby email and password
