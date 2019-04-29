@@ -2,7 +2,7 @@
 
 ## Production ReadME(on going)
 
-## User Auth(1 day)
+## User Auth(2 days)
 * Users can sign up, sign in and logout
 * Demo login with dumby email and password
 * Only User who are signed in can use any of the features
