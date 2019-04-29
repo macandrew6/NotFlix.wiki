@@ -6,7 +6,7 @@
 ***
 ## `Users`
   * `/api/users`
-  * * POST / Api::UsersController#create => **show/users/show.json.builder**
+  ** POST / Api::UsersController#create => **show/users/show.json.builder**
 
 ## `Session`
   * `/api/session`
