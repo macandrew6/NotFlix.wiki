@@ -7,7 +7,8 @@
 | session_token   | string    | not-null, indexed, unique |
 | created_at      | datetime  | not-null                  |
 | updated_at      | datetime  | not-null                  |
-
+* index `email, unique: true`
+* index `session_token, unique: true`
 Associations:
 * has many lists
 
@@ -18,15 +19,12 @@ Associations:
 | title          | string    | not-null                  |
 | description    | text      | not-null                  |
 | rating         | string    | not-null                  |
-| image_url      | string    | not-null, indexed, unique |
-| video_url      | string    | not-null                  |
-| trailer_url    | string    | not-null, indexed, unique |
 | content_length | string    | not-null                  |
 | created_at     | datetime  | not-null                  |
 | updated_at     | datetime  | not-null                  |
-
+* index `title unique: true`
 Associations:
-* has many lists
+* has one list
 * has many genres
 
 ## Genres
@@ -36,7 +34,7 @@ Associations:
 | name        | string    | not-null              |
 | created_at  | datetime  | not-null              |
 | updated_at  | datetime  | not-null              |
-
+* index `name unique: true`
 Associations:
 * has many movies
 
@@ -48,10 +46,11 @@ Associations:
 | genre_id    | integer   | not-null, foreign key |
 | created_at  | datetime  | not-null              |
 | updated_at  | datetime  | not-null              |
-
+* index `movie_id foreign_key`
+* index `genre_id foreign_key`
 Associations:
-* belongs to movie
-* belongs to genre
+* has_many movies
+* belongs to genres
 
 ## My_Lists
 | column name | data type |        details        |
@@ -60,3 +59,8 @@ Associations:
 | movie_id    | integer   | not-null, foreign key |
 | created_at  | datetime  | not-null              |
 | updated_at  | datetime  | not-null              |
+* index `user_id foreign_key`
+* index `movie_id foreign_key`
+Associations:
+* has many movies
+* belongs to user
