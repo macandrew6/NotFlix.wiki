@@ -4,6 +4,8 @@ Link to the NotFlix <- link to heroku goes here
 
 # NotFlix Proposal
 
+* [MVP List](https://github.com/macandrew6/NotFlix/wiki/MVP-List)
+
 * [Schema](https://github.com/macandrew6/NotFlix/wiki/Schema)
 
 * [Sample State](https://github.com/macandrew6/NotFlix/wiki/Sample-State)
