@@ -11,23 +11,14 @@
         email: 'khalesi@got.com'
       }
     },
-    // potential profile data <= must talk to mike
-    lists: {
+    myLists: {
       1: {
-        id: 1,
-        name: 'Notflix Originals'
+        userId: 1,
+        movieId: 1
       },
       2: {
-        id: 2,
-        name: 'New Releases'
-      },
-      3: {
-        id: 3,
-        name: 'Trending Now'
-      },
-      4: {
-        id: 4,
-        name: 'Comedies'
+        userId: 1,
+        movieId: 2
       }
     },
     movies: {
@@ -36,9 +27,6 @@
         title: 'Boss Baby',
         description: 'A cartoon baby movie',
         rating: 'PG-13',
-        img_url: 's3awsorrailscontentcontainerserver.com',
-        video_url: 's3awsorrailscontentcontainerserver.com',
-        trailer_url: 's3awsorrailscontentcontainerserver.com',
         content_length: '1:50'
       },
       2: {
@@ -46,9 +34,6 @@
         title: 'White Chicks',
         description: 'Undercovers detective find themselves on the cusp of solving some mystery',
         rating: 'PG',
-        img_url: 's3awsorrailscontentcontainerserver.com',
-        video_url: 's3awsorrailscontentcontainerserver.com',
-        trailer_url: 's3awsorrailscontentcontainerserver.com',
         content_length: '1:50'
       }
     },
@@ -64,16 +49,6 @@
       3: {
         id: 3,
         name: 'Horror/Thriller'
-      }
-    }
-    movies_lists: {
-      1: {
-        movie_id: 1,
-        list_id: 3
-      },
-      2: {
-        movie_id: 2,
-        list_id: 4
       }
     },
     movies_genres: {
