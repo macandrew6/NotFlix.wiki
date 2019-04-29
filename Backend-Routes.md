@@ -17,19 +17,18 @@
 ## MyLists
   * `/api/lists`
     * `GET` / Api::MyListsController#index => **mylists/index.json.builder**
-  * `/api/lists/:id`
+  * `/api/lists/:movieId`
     * `GET` / Api::MyListsController#show => **mylists/show.json.builder**
-  * `/api/lists/:id`
+  * `/api/lists/:movieId`
     * `PATCH` / Api::MyListsController#update => **mylists/show.json.builder** maybe
-  * DESTROY
+  * `/api/lists/:movieId`
+    * `DELETE` / Api::MyListsController#delete => **mylists/show.json.builder** maybe
  
 ## Movies
   * `/api/movies`
     * `GET` / Api::MoviesController#index => **movies/index.json.builder**
   * `/api/movies/:id`
     * `GET` / Api::MoviesController#show => **movies/show.json.builder**
-  * `/api/movies/:id`
-    * `DELETE` / Api::MoviesController#destroy => **movies/show.json.builder**
 
 ## Genres
   * `/api/genres`
