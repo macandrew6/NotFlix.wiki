@@ -49,7 +49,7 @@
 * index `movie_id foreign_key`
 * index `genre_id foreign_key`
 ### Associations:
-* has_many movies
+* belongs to movies
 * belongs to genres
 
 ## My_Lists
@@ -62,5 +62,5 @@
 * index `user_id foreign_key`
 * index `movie_id foreign_key`
 ### Associations:
-* has many movies
+* belongs to movies
 * belongs to user
