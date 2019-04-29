@@ -9,7 +9,7 @@
 | updated_at      | datetime  | not-null                  |
 * index `email, unique: true`
 * index `session_token, unique: true`
-Associations:
+### Associations:
 * has many lists
 
 ## Movies
@@ -23,7 +23,7 @@ Associations:
 | created_at     | datetime  | not-null                  |
 | updated_at     | datetime  | not-null                  |
 * index `title unique: true`
-Associations:
+### Associations:
 * has one list
 * has many genres
 
@@ -35,7 +35,7 @@ Associations:
 | created_at  | datetime  | not-null              |
 | updated_at  | datetime  | not-null              |
 * index `name unique: true`
-Associations:
+### Associations:
 * has many movies
 
 ## Movies_Genres
@@ -48,7 +48,7 @@ Associations:
 | updated_at  | datetime  | not-null              |
 * index `movie_id foreign_key`
 * index `genre_id foreign_key`
-Associations:
+### Associations:
 * has_many movies
 * belongs to genres
 
@@ -61,6 +61,6 @@ Associations:
 | updated_at  | datetime  | not-null              |
 * index `user_id foreign_key`
 * index `movie_id foreign_key`
-Associations:
+### Associations:
 * has many movies
 * belongs to user
