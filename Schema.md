@@ -46,6 +46,8 @@
 | genre_id    | integer   | not-null, foreign key |
 | created_at  | datetime  | not-null              |
 | updated_at  | datetime  | not-null              |
+`movie_id` references `movies`
+`genre_id` references `genres`
 * index `movie_id foreign_key`
 * index `genre_id foreign_key`
 ### Associations:
@@ -59,6 +61,8 @@
 | movie_id    | integer   | not-null, foreign key |
 | created_at  | datetime  | not-null              |
 | updated_at  | datetime  | not-null              |
+`user_id` references `users`
+`movie_id` references `movies`
 * index `user_id foreign_key`
 * index `movie_id foreign_key`
 ### Associations:
