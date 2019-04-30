@@ -16,7 +16,7 @@
 |   column name  | data type |          details          |
 |:--------------:|:---------:|:-------------------------:|
 | id             | integer   | not-null, primary key     |
-| title          | string    | not-null                  |
+| title          | string    | not-null, indexed, unique |
 | description    | text      | not-null                  |
 | rating         | string    | not-null                  |
 | content_length | string    | not-null                  |
@@ -28,24 +28,24 @@
 * has many genres
 
 ## Genres
-| column name | data type |        details        |
-|:-----------:|:---------:|:---------------------:|
-| id          | integer   | not-null, primary key |
-| name        | string    | not-null              |
-| created_at  | datetime  | not-null              |
-| updated_at  | datetime  | not-null              |
+| column name | data type |        details            |
+|:-----------:|:---------:|:-------------------------:|
+| id          | integer   | not-null, primary key     |
+| name        | string    | not-null, indexed, unique |
+| created_at  | datetime  | not-null                  |
+| updated_at  | datetime  | not-null                  |
 * index `name unique: true`
 ### Associations:
 * has many movies
 
 ## Movies_Genres
-| column name | data type |        details        |
-|:-----------:|:---------:|:---------------------:|
-| id          | integer   | not-null, primary key |
-| movie_id    | integer   | not-null, foreign key |
-| genre_id    | integer   | not-null, foreign key |
-| created_at  | datetime  | not-null              |
-| updated_at  | datetime  | not-null              |
+| column name | data type |            details             |
+|:-----------:|:---------:|:------------------------------:|
+| id          | integer   | not-null, primary key          |
+| movie_id    | integer   | not-null, indexed, foreign key |
+| genre_id    | integer   | not-null, indexed, foreign key |
+| created_at  | datetime  | not-null                       |
+| updated_at  | datetime  | not-null                       |
 `movie_id` references `movies`
 `genre_id` references `genres`
 * index `movie_id foreign_key`
@@ -55,12 +55,12 @@
 * belongs to genres
 
 ## My_Lists
-| column name | data type |        details        |
-|:-----------:|:---------:|:---------------------:|
-| user_id     | integer   | not-null, primary key |
-| movie_id    | integer   | not-null, foreign key |
-| created_at  | datetime  | not-null              |
-| updated_at  | datetime  | not-null              |
+| column name | data type |             details            |
+|:-----------:|:---------:|:------------------------------:|
+| user_id     | integer   | not-null, indexed, foreign key |
+| movie_id    | integer   | not-null, indexed, foreign key |
+| created_at  | datetime  | not-null                       |
+| updated_at  | datetime  | not-null                       |
 `user_id` references `users`
 `movie_id` references `movies`
 * index `user_id foreign_key`
