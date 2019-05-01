@@ -5,10 +5,11 @@
     * Splash
       * SignUp
       * SignIn
-        * Navbar
-        * MyList
-        * Home
-        * GenreLists
+        * Browse
+          * Navbar
+          * MyList
+          * Home
+          * GenreLists
 
 ## Frontend Routes
 ***
