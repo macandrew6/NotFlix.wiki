@@ -1,6 +1,6 @@
 # Welcome to the NotFlix wiki!
 
-Link to the NotFlix <- link to heroku goes here
+Link to the [NotFlix](https://not-flix.herokuapp.com/#/)
 
 # NotFlix Proposal
 
