@@ -3,7 +3,7 @@
 * Root
   * App
     * Splash
-      * SignUp
+      * SignUp --> avatar selection page
       * SignIn
         * Browse
           * Navbar
