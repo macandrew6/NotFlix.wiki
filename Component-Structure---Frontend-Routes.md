@@ -6,7 +6,7 @@
       * SignUp --> avatar selection page
       * SignIn
         * Browse
-          * Navbar
+          * Navbar (make nav opacity:0 when at the top of the page, fades in as you scroll down)
           * MyList
           * Home
           * GenreLists
@@ -17,7 +17,6 @@
   *  Route exact path=`"/"` => component={**Splash**}
   *  AuthRoute path=`"/signup"` => component={**SignupContainer**}
   *  AuthRoute path=`"/login"` => component={**LoginContainer**}
-  *  ProtectedRoute path=`"/browse"` => component={**NavBarContainer**}
   *  ProtectedRoute path=`"/browse/search/:searchParams"` => component={**SearchBarContainer**}
      * GenresIndexItem
      * MoviesIndexItem
