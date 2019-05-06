@@ -66,9 +66,6 @@
       }
     }
   },
-  ui: {
-    modalOpen: false
-  },
   errors: {
     session: ["Invalid email or password"]
   },
