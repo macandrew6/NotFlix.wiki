@@ -53,20 +53,6 @@
         name: 'Horror/Thriller',
         movieIds: []
       }
-    },
-    movies_genres: {
-      1: {
-        movie_id: 1,
-        genre_id: 1
-      },
-      2: {
-        movie_id: 1,
-        genre_id: 2
-      },
-      3: {
-        movie_id: 2,
-        genre_id: 2
-      }
     }
   },
   errors: {
