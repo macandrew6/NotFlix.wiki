@@ -41,14 +41,17 @@
       1: {
         id: 1,
         name: 'Animation',
+        movieIds: [1]
       },
       2: {
         id: 2,
-        name: 'Comedy'
+        name: 'Comedy',
+        movieIds: [2]
       },
       3: {
         id: 3,
-        name: 'Horror/Thriller'
+        name: 'Horror/Thriller',
+        movieIds: []
       }
     },
     movies_genres: {
