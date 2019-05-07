@@ -16,7 +16,7 @@
 
 ## UserMovies
   * `/api/user_movies`
-    * `POST` / Api::MyListsController#create => **mylists/show.json.builder**
+    * `POST` / Api::MyListsController#create => **user_movies/show.json.builder**
 
 ## Movies
   * `/api/movies`
