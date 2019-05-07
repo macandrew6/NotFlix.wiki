@@ -54,7 +54,7 @@
 * belongs to movies
 * belongs to genres
 
-## My_Lists
+## User_Movies
 | column name | data type |             details            |
 |:-----------:|:---------:|:------------------------------:|
 | user_id     | integer   | not-null, indexed, foreign key |
