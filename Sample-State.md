@@ -11,16 +11,13 @@
         email: 'khalesi@got.com'
       }
     },
-    myLists: {
-      1: {
-        userId: 1,
-        movieId: 1
-      },
-      2: {
-        userId: 1,
-        movieId: 2
-      }
-    },
+    userMovies: [{
+        id: 1,
+        title: 'Boss Baby',
+        description: 'A cartoon baby movie',
+        rating: 'PG-13',
+        content_length: '1:50'
+      }],
     movies: {
       1: {
         id: 1,
